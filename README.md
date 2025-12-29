@@ -1,2 +1,0 @@
-# learn
-self learn javascript
