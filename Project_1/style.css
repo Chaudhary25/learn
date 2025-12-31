@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'General Sans regular';
+    font-family: 'General Sans medium';
 }
 
 body,html{
@@ -10,13 +10,13 @@ body,html{
     width: 100%;
 }
 #main{
-    width: 100%;
+    width: 100%;;
 }
 
 #header{
     width: 100%;
     color: #fff;
-    height: 100vh; 
+    height: 250vh; 
     background-color:black;
 }
 
@@ -37,19 +37,19 @@ body,html{
 
 }
 #heading{
-    margin-top: 90px;
+    margin-top: 50px;
 }
 #heading h1{
     line-height: 1;
     margin-left: 30px;
     font-size: 9vw;
     text-transform: uppercase;
-    font-weight: 900;
+    font-weight: 300;
     opacity: .6;
 }
 
 #heading #head{
-    margin-left: 250px;
+    margin-left: 180px;
 }
 
 .block{
@@ -102,4 +102,33 @@ body,html{
     justify-content: center;
     border-radius: 50%;
     background-color: #888;
+}
+
+#second{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    padding-top: 200px;
+    padding-right: 10vw;
+    color: #fff;
+}
+
+.elem{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 0;
+    width: 100%;
+    border: 1px solid #888;
+    padding: 3.5vw 3vw;
+}
+
+.elem h1{
+    text-transform: uppercase;
+    font-size: 7.6vw;
+    opacity: .7;
+}
+
+.lastelem{
+    border-bottom: 1px solid #888;
 }
