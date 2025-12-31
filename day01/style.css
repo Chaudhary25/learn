@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%; 
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1766933366411-7a921aebe181?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+
+#overlay {
+    height: 100%;
+    width: 100%;
+    background-color:rgba(255, 68, 0, 0.256);
+}
+
+#overlay h1{
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: anurati-regular;
+    color: bisque;
+    text-transform:uppercase;
+    font-size: 40px;
+    font-weight: 300;
+    letter-spacing: 30px;
+}
+
+#line{
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 30%;
+    height: 1px;
+    background-color: #fff;
+}
+button{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 160px;
+    height: 45px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 100;
+    text-transform: uppercase;
+    border-radius: 15px;
+}
+
+button:hover{
+    background-color: black;
+    color: #fff;
+    border-radius: 30px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    border: none;
+    width: 180px;
+}

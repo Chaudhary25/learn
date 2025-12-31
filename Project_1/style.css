@@ -1,11 +1,105 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: 0;
-    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+    font-family: 'General Sans regular';
 }
 
 body,html{
     height: 100%;
     width: 100%;
+}
+#main{
+    width: 100%;
+}
+
+#header{
+    width: 100%;
+    color: #fff;
+    height: 100vh; 
+    background-color:black;
+}
+
+#nav{
+    color: #fff;
+    padding: 20px 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+#nav a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+#heading{
+    margin-top: 90px;
+}
+#heading h1{
+    line-height: 1;
+    margin-left: 30px;
+    font-size: 9vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    opacity: .6;
+}
+
+#heading #head{
+    margin-left: 250px;
+}
+
+.block{
+    width: fit-content;
+}
+
+.block h5{
+    text-align: right;
+    opacity: .6;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+#sideheading{
+    margin-top: 100px;
+    padding-right: 50px;
+}
+#sideheading h5{
+    text-transform: uppercase;
+    margin-top: .5vw;
+    font-size: 1vw;
+    text-align: right;
+}
+
+#footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    bottom: 3%;
+    padding: 0 2vw;
+}
+
+#footer a{
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+#footer #iconset{
+    display: flex;
+    gap: 5px;
+}
+
+#footer .circle{
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #888;
 }
