@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: 'Anurati regular';
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: cadetblue;
+    background-image: url(https://images.unsplash.com/photo-1521938739809-0f40f1cfd90c?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+
+#overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(127, 255, 212, 0.152);
+}
+
+#overlay h1 {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: burlywood;
+    font-size: 100px;
+    text-transform: uppercase;
+    font-weight: 100;
+    letter-spacing: 55px;
+    transition:ease-in-out 1s;
+}
+
+#line {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 45%;
+    height: 1px;
+    background-color: #fff;
+}
+
+button{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 20vw;
+    height: 5vh;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: bisque;
+    background-color: transparent;
+    border: 1px solid bisque;
+    border-radius: 30px;
+    transition:ease-in-out 1s;
+}
+
+button:hover{
+    background-color: bisque;
+    color: teal;
+    border: none;
+    width: 30vw;
+}
+
+#overlay h1:hover{
+    color: teal;
+    font-size: 200px;
+    font-weight: 400;
+    letter-spacing: 30px;
+}
